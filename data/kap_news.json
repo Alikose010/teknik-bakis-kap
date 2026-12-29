@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-28T21:30:42.538413+00:00",
-  "count": 49,
+  "lastUpdated": "2026-12-29T03:54:41.578957+00:00",
+  "count": 46,
   "items": [
+    {
+      "title": "Anasayfa Kap Haberleri Kap Haberleri Borsada işlem gören şirketlerin Kamuyu Aydınlatma Platformu (KAP) üzerinden paylaştığı resmi bildirimleri ve son gelişmeleri burada bulabilirsin. KAP haberlerinde ",
+      "summary": "",
+      "source": "KAP",
+      "time": "29.12.2026 03:54",
+      "url": "https://www.getmidas.com/kap-haberleri/",
+      "within72h": true,
+      "rawDate": "2026-12-29T03:54:41.577387+00:00"
+    },
     {
       "title": "Ürünler Keşfet Hakkımızda Canlı Borsa Atlas&#039;a giriş yap Midas&#039;ı indir Ürünler",
       "summary": "",
@@ -406,42 +415,6 @@
       "url": "https://www.getmidas.com/kap-haberleri/",
       "within72h": true,
       "rawDate": "2026-12-27T02:03:49.398540+00:00"
-    },
-    {
-      "title": "Kalyon Güneş, 25 Aralık'ta ortalama 46,16 TL fiyattan 44.930 TL nominal değerli KLYPV payı geri aldı. Şirketin sahip olduğu payların toplam nominal değeri 6.365.186 TL'ye, sermayeye oranı %1,38'e ulaş",
-      "summary": "",
-      "source": "KLYPV",
-      "time": "25.12.2026 22:03",
-      "url": "https://www.getmidas.com/kap-haberleri/",
-      "within72h": true,
-      "rawDate": "2026-12-25T22:03:29.959313+00:00"
-    },
-    {
-      "title": "Ekim Turizm, 25 Aralık 2026'da ortalama 13,01 TL fiyattan 200.000 adet payı geri aldı. Toplam geri alınan pay sayısı 34.564.346 adete ulaşarak şirket sermayesinin %4,15'ine karşılık geldi.",
-      "summary": "",
-      "source": "KAP",
-      "time": "25.12.2026 22:03",
-      "url": "https://www.getmidas.com/kap-haberleri/",
-      "within72h": true,
-      "rawDate": "2026-12-25T22:03:29.959330+00:00"
-    },
-    {
-      "title": "Merko Gida, 25 Aralık'ta Borsa İstanbul'da ortalama 1,07 TL fiyattan 200.000 adet payı geri aldı. Geri alınan payların nominal değeri 9,45 milyon TL'ye ulaşırken sermayedeki payı %1,11 oldu.",
-      "summary": "",
-      "source": "KAP",
-      "time": "25.12.2026 22:03",
-      "url": "https://www.getmidas.com/kap-haberleri/",
-      "within72h": true,
-      "rawDate": "2026-12-25T22:03:29.959346+00:00"
-    },
-    {
-      "title": "Gübre Fabrikaları, pay sahiplerinin menfaatlerinin korunması ve pay fiyatındaki dalgalanmaların azaltılması amacıyla pay geri alım bildirimi yaptı.",
-      "summary": "",
-      "source": "KAP",
-      "time": "25.12.2026 22:03",
-      "url": "https://www.getmidas.com/kap-haberleri/",
-      "within72h": true,
-      "rawDate": "2026-12-25T22:03:29.959358+00:00"
     }
   ]
 }
